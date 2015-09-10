@@ -1,4 +1,6 @@
-#labels Featured,Phase-Design
+
+
+
 
 This project aims to implement !PubSubHubbub in a Java application, targeted for deployment on typical Servlet engines like Apache Tomcat. It also supports additional protocols, such as streaming APIs through a pluggable interface.
 
@@ -11,4 +13,4 @@ In addition to the publish-subscribe engine, there are two other major types of 
 Components can listen for subscriber changes, e.g. when a subscriber subscribes to a topic. This can typically be used to enable dynamic publishers which only acts when a subscriber is active.
 
 The following picture shows an a high level overview.
-[[http://oppna-program-pubsub-service.googlecode.com/svn/wiki/images/pubsub-overview.png]]
+![](https://github.com/Vastra-Gotalandsregionen/oppna-program-pubsub-service/wiki/images/pubsub-overview.png)

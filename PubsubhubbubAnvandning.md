@@ -1,6 +1,7 @@
-#Listar användningsområden för Pubsubhubbub
+
+1. Listar anv?ndningsomr?den f?r Pubsubhubbub
 
 #Pubsubhubbub och indexering
-Pubsubhubbub kan istället med fördel användas för att driva indexering av dokument. Sökmotorn får då vara en server som lyssnar på uppdateringar från flöden. Källsystemen implementerar signalering till pubsubhubbub vilket gör att dokumenten blir indexerade väldigt snabbt och sökmotorn slipper crawla in dokument. Detta innebär att lasten på källsystemen (framförallt EpiServer) kommer minska betydligt.
+Pubsubhubbub kan ist?llet med f?rdel anv?ndas f?r att driva indexering av dokument. S?kmotorn f?r d? vara en server som lyssnar p? uppdateringar fr?n fl?den. K?llsystemen implementerar signalering till pubsubhubbub vilket g?r att dokumenten blir indexerade v?ldigt snabbt och s?kmotorn slipper crawla in dokument. Detta inneb?r att lasten p? k?llsystemen (framf?rallt EpiServer) kommer minska betydligt.
 
-Fördelen är också att ett protokoll kan användas både för att göra dokument sökbara men också för att signalera till andra system. 
+F?rdelen ?r ocks? att ett protokoll kan anv?ndas b?de f?r att g?ra dokument s?kbara men ocks? f?r att signalera till andra system. 

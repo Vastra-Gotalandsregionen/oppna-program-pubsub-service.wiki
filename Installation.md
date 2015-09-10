@@ -1,4 +1,6 @@
-#labels Phase-Deploy
+
+
+
 
 # Introduction 
 
@@ -8,16 +10,16 @@ In addition, you'll need a database compliant with Hibernate, e.g. PostgreSQL, M
 
 To configure the application, you'll need to create a configuration file in ${user.home}/.pubsub/pubsub.properties. The file should contain the following:
 
-	
-	database.driver#org.hsqldb.jdbcDriver
-	database.url#jdbc:hsqldb:mem:push
-	database.user#sa
-	database.password
-	hibernate.database.dialect#org.hibernate.dialect.HSQLDialect
-	
-	hibernate.database.showsql#false
-	hibernate.database.schema#create
-	
+
+    database.driver=org.hsqldb.jdbcDriver
+    database.url=jdbc:hsqldb:mem:push
+    database.user=sa
+    database.password=
+    hibernate.database.dialect=org.hibernate.dialect.HSQLDialect
+    
+    hibernate.database.showsql=false
+    hibernate.database.schema=create
+    
 
 In the example above, the HSQL JDBC driver is used. Replace this and the related properties to match your database setup.
 
