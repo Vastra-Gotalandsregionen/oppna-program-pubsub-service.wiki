@@ -2,137 +2,137 @@
 
 
 # Bakgrund 
-Den redaktionella processen inom en organisation av idag har ett antal utmaningar. Informationen man l?mnar ut p? sin webbplats ska bland annat vara relevant f?r m?lgruppen man v?nder sig till, aktuell och kvalitetsgranskad.
+Den redaktionella processen inom en organisation av idag har ett antal utmaningar. Informationen man lämnar ut på sin webbplats ska bland annat vara relevant för målgruppen man vänder sig till, aktuell och kvalitetsgranskad.
 
-Ofta finns information som man har anledning att ?tervinna fr?n andra informationsk?llor till sin egen webbplats. Detta kan bero p? att n?gon annan sitter p? ?mnets expertis, centralisering av utl?mnande av specifik information mot en viss m?lgrupp eller att man lokalt i sin egen organisation inte har anledning att l?gga resurser p? n?got n?gon annan redan gjort.
+Ofta finns information som man har anledning att återvinna från andra informationskällor till sin egen webbplats. Detta kan bero på att någon annan sitter på ämnets expertis, centralisering av utlämnande av specifik information mot en viss målgrupp eller att man lokalt i sin egen organisation inte har anledning att lägga resurser på något någon annan redan gjort.
 
-H?r finns behovet av att h?mta in frukten av n?gon annans arbete.
-Dock uppst?r fr?getecken kring huruvida informationen man h?mtar in ?ver tid kommer vara aktuell, uppdaterad, kvalitetsgranskad eller ens tillg?nglig.
+Här finns behovet av att hämta in frukten av någon annans arbete.
+Dock uppstår frågetecken kring huruvida informationen man hämtar in över tid kommer vara aktuell, uppdaterad, kvalitetsgranskad eller ens tillgänglig.
 
-Nedan f?ljer exempel p? hur detta ofta g?rs p? webben idag.
+Nedan följer exempel på hur detta ofta görs på webben idag.
 
 ## Manuellt klipp och klistra 
-Redakt?rer g?r ibland lokala kopior av information fr?n trov?rdiga k?llor. Det kan vara allt fr?n att ?teranv?nda text, bilder eller PDF-dokument.
+Redaktörer gör ibland lokala kopior av information från trovärdiga källor. Det kan vara allt från att återanvända text, bilder eller PDF-dokument.
 
 *Exempel:*<br />
 <img src#"http://lh3.ggpht.com/_UyoX091sFhQ/S0Ia7bPHXhI/AAAAAAAAAB0/EL953uGo7WY/manuell_kopiering.png" alt"Manuell kopiering" />
 <br />
-<br />Denna l?sning kan i vissa specifika fall fungera. Normalfallet ?r dock att detta inte ?r en bra l?sning. 
+<br />Denna lösning kan i vissa specifika fall fungera. Normalfallet är dock att detta inte är en bra lösning. 
 
 *Nackdelar:*
-  * Det skapas det en kopia fr?nkopplat originalet.
+  * Det skapas det en kopia frånkopplat originalet.
   * Om originalet uppdateras riskerar kopian att i samma stund bli inaktuell eller direkt missvisande.
-  * Tidskr?vande f?r redakt?ren att h?lla reda p? om informationen fortfarande ?r aktuell.
+  * Tidskrävande för redaktören att hålla reda på om informationen fortfarande är aktuell.
 
-## H?nvisa bes?karen vidare 
-F?r att inte riskera att ha vilseledande, utdaterad eller felaktig information ?r det smidigt att p? sin egen webbplats l?nka direkt till en trov?rdig k?lla och ?verl?ta informationens uppdaterande till k?llan.
+## Hänvisa besökaren vidare 
+För att inte riskera att ha vilseledande, utdaterad eller felaktig information är det smidigt att på sin egen webbplats länka direkt till en trovärdig källa och överlåta informationens uppdaterande till källan.
 
 *Exempel:*<br />
-<img src#"http://lh6.ggpht.com/_UyoX091sFhQ/S0Ia7bga7HI/AAAAAAAAABw/buPeVKbqo7A/lankar_till_kalla.png" alt"L?nkar bes?karen till informations k?lla" />
+<img src#"http://lh6.ggpht.com/_UyoX091sFhQ/S0Ia7bga7HI/AAAAAAAAABw/buPeVKbqo7A/lankar_till_kalla.png" alt"Länkar besökaren till informations källa" />
 <br /> 
 <br />*Nackdelar:*
-  * Informationsk?llan kan ?ndra adresserna till sin webbplats och d? bryts ofta alla l?nkar. Bes?karen du h?nvisar vidare m?ts av allt fr?n mer eller mindre pedagogiska felmeddelanden, eller kanske k?llans s?kfunktion etc.
-  * Tidskr?vande f?r redakt?rerna, s?rskilt d? adresser helt eller delvis ?ndras hos de informationsk?llor som anv?nds.
-  * Din webbplats bes?kare har n?dv?ndigtvis ingen relation till, eller ens f?rtroende f?r, k?llan du h?nvisar dem till.
-  * Du skickar iv?g en bes?kare som kan ha fler ?renden p? din webbplats och du tappar kontrollen ?ver bes?karens upplevelse n?r den l?mnar din webbplats.
+  * Informationskällan kan ändra adresserna till sin webbplats och då bryts ofta alla länkar. Besökaren du hänvisar vidare möts av allt från mer eller mindre pedagogiska felmeddelanden, eller kanske källans sökfunktion etc.
+  * Tidskrävande för redaktörerna, särskilt då adresser helt eller delvis ändras hos de informationskällor som används.
+  * Din webbplats besökare har nödvändigtvis ingen relation till, eller ens förtroende för, källan du hänvisar dem till.
+  * Du skickar iväg en besökare som kan ha fler ärenden på din webbplats och du tappar kontrollen över besökarens upplevelse när den lämnar din webbplats.
 
-## N?gon form av automatisk import av information 
-En teknisk l?sning f?r att automatisk h?mta viss information finns det n?gra exempel p? idag. Ibland erbjuder informationsk?llan att man kan utveckla en funktion som h?mtar in den information man beh?ver. 
-P? s? s?tt blir informationen i dess senaste version tillg?nglig f?r din webbplats och den kan ocks? uppdateras n?r k?llan uppdaterar n?got.
+## Någon form av automatisk import av information 
+En teknisk lösning för att automatisk hämta viss information finns det några exempel på idag. Ibland erbjuder informationskällan att man kan utveckla en funktion som hämtar in den information man behöver. 
+På så sätt blir informationen i dess senaste version tillgänglig för din webbplats och den kan också uppdateras när källan uppdaterar något.
 
 *Exempel:*<br />
 <img src#"http://lh6.ggpht.com/_UyoX091sFhQ/S0Ia7L8v0II/AAAAAAAAABo/9hbDu5k8ymQ/automatisk-import.png" alt"Automatisk import nattetid" />
  
-<br />F?rdelarna ?r att redakt?rerna slipper g?ra jobbet manuellt, att informationen l?mnas av den webbplats som bes?karen valt att s?ka upp och att materialet kan uppdateras av sig sj?lvt.
+<br />Fördelarna är att redaktörerna slipper göra jobbet manuellt, att informationen lämnas av den webbplats som besökaren valt att söka upp och att materialet kan uppdateras av sig självt.
 
-Detta kan se ut som nedan n?r 1177.se erbjuder en tj?nst f?r att importera artiklar till andra webbplatser som vill ?tervinna v?rdrelaterad information.<br /><br />
-<img src#"http://lh5.ggpht.com/_UyoX091sFhQ/S0Ib4jB0yzI/AAAAAAAAACI/grT61ozLwpM/1177-exempel_tumme.png" alt"1177.se ?r k?llan till informationen" border#"1" /> <img src"http://lh4.ggpht.com/_UyoX091sFhQ/S0Ib4vbLdUI/AAAAAAAAACE/Du7sOEEXYS8/VGR-exempel_tumme.png" alt#"vard.vgregion.se importerar samma texter fr?n 1177.se" border"1" />
+Detta kan se ut som nedan när 1177.se erbjuder en tjänst för att importera artiklar till andra webbplatser som vill återvinna vårdrelaterad information.<br /><br />
+<img src#"http://lh5.ggpht.com/_UyoX091sFhQ/S0Ib4jB0yzI/AAAAAAAAACI/grT61ozLwpM/1177-exempel_tumme.png" alt"1177.se är källan till informationen" border#"1" /> <img src"http://lh4.ggpht.com/_UyoX091sFhQ/S0Ib4vbLdUI/AAAAAAAAACE/Du7sOEEXYS8/VGR-exempel_tumme.png" alt#"vard.vgregion.se importerar samma texter från 1177.se" border"1" />
 <br />
 
 *Nackdelar:*
-  * ?r det den som kontaktar informationsk?llan f?rst och lanserar id?n som ska betala hela utvecklingen ?ven om det tillkommer flera nyttjare av funktionen senare?
-  * N?gon kommer f? f?rvaltningen av importen p? sitt bord med allt vad det inneb?r.
-  * Kostsamt d? det med stor sannolikhet finns flera nyttiga informationsk?llor och d? det sannolikt kr?vs flera olika importl?sningar som alla l?ser samma grundbehov = att importera information.
-    * Detta kompliceras ocks? ytterligare av att varje k?lla kommer ha problem med att media s?som bilder, video som h?r till information kan bli sv?r att f? med (som i exemplet ovan d? bilder filtreras bort d? de annars skulle f?rst?ra sidans bredd).
-  * Det ?r inte s?kert att det r?cker med att uppdatera informationen nattetid via import.
-    * I vissa fall ?r det avg?rande att korrekt information skickas ?ver s? skyndsamt som m?jligt. T?nk dig exempelvis att ett fel finns i en text som r?dg?r kring n?got som kan ha livsavg?rande f?ljder f?r en patient. Detta ?r en situation det inte ?r s?kert att best?llaren av importfunktionen f?ruts?g.
-  * Informationen man h?mtar in blir v?ldigt beroende av att importen fr?n informationsk?llan fungerar som det ?r t?nkt. Beroende p? hur denna l?sning konstrueras kan det medf?ra allt ifr?n att bes?karen m?ts av felmeddelanden p? din webbplats till att din webbplats ?nd? har inaktuell information d? importen pl?tsligt slutar att fungera.
-  * Kan bli kostsamt att byta k?lla.
+  * Är det den som kontaktar informationskällan först och lanserar idén som ska betala hela utvecklingen även om det tillkommer flera nyttjare av funktionen senare?
+  * Någon kommer få förvaltningen av importen på sitt bord med allt vad det innebär.
+  * Kostsamt då det med stor sannolikhet finns flera nyttiga informationskällor och då det sannolikt krävs flera olika importlösningar som alla löser samma grundbehov = att importera information.
+    * Detta kompliceras också ytterligare av att varje källa kommer ha problem med att media såsom bilder, video som hör till information kan bli svår att få med (som i exemplet ovan då bilder filtreras bort då de annars skulle förstöra sidans bredd).
+  * Det är inte säkert att det räcker med att uppdatera informationen nattetid via import.
+    * I vissa fall är det avgörande att korrekt information skickas över så skyndsamt som möjligt. Tänk dig exempelvis att ett fel finns i en text som rådgör kring något som kan ha livsavgörande följder för en patient. Detta är en situation det inte är säkert att beställaren av importfunktionen förutsåg.
+  * Informationen man hämtar in blir väldigt beroende av att importen från informationskällan fungerar som det är tänkt. Beroende på hur denna lösning konstrueras kan det medföra allt ifrån att besökaren möts av felmeddelanden på din webbplats till att din webbplats ändå har inaktuell information då importen plötsligt slutar att fungera.
+  * Kan bli kostsamt att byta källa.
 
-Id?n med en automatiserad import som s?dan ?r inte fel. Problemet ?r att det fortfarande finns ett antal potentiella brister som kan avskr?cka b?de informationsk?llan och nyttjaren av en automatiserad import.
+Idén med en automatiserad import som sådan är inte fel. Problemet är att det fortfarande finns ett antal potentiella brister som kan avskräcka både informationskällan och nyttjaren av en automatiserad import.
 
-*L?sningen ?r standarder och specifikt i detta fall syndikering f?r informationsutbytet.*<br />
-F?rst en liten genomg?ng av vad syndikering ?r.
+*Lösningen är standarder och specifikt i detta fall syndikering för informationsutbytet.*<br />
+Först en liten genomgång av vad syndikering är.
 
-# Vad ?r syndikering? 
-Syndikering och syndikat ?r inte speciellt vanliga ord i det svenska spr?ket. Syndikat f?rklaras ungef?rligen som:
+# Vad är syndikering? 
+Syndikering och syndikat är inte speciellt vanliga ord i det svenska språket. Syndikat förklaras ungefärligen som:
   En sammanslutning av representanter/ombud
 
-Sl?r man upp det p? Google (med s?kfr?gan define: syndicate) beskrivs det med att vara en l?s sammanslutning av parter som samarbetar mot ett gemensamt m?l.
-Det exemplifieras ofta med hj?lp av media som satt samarbete av information i system.
+Slår man upp det på Google (med sökfrågan define: syndicate) beskrivs det med att vara en lös sammanslutning av parter som samarbetar mot ett gemensamt mål.
+Det exemplifieras ofta med hjälp av media som satt samarbete av information i system.
   The act of syndicating a news feature by publishing it in multiple newspapers etc simultaneously
-K?lla: [Wikipedia](http://en.wiktionary.org/wiki/syndication )
+Källa: [Wikipedia](http://en.wiktionary.org/wiki/syndication )
 
-*Syndikering ?r publicering och prenumeration:*<br />
-  * Publicering - egen organisation st?r som avs?ndare f?r information andra har eller kan ha behov av.
-  * Prenumeration - egen organisation ?r mottagare av information som syndikeras av andra parter.
+*Syndikering är publicering och prenumeration:*<br />
+  * Publicering - egen organisation står som avsändare för information andra har eller kan ha behov av.
+  * Prenumeration - egen organisation är mottagare av information som syndikeras av andra parter.
 
-Med syndikering avses i detta sammanhang att ens egen organisation kan agera b?de som en nyhetsbyr? och en lokal tidning genom att samarbeta om information som flera har nytta av. 
-Ibland ?r man mottagare av informationen, och ibland avs?ndare.
+Med syndikering avses i detta sammanhang att ens egen organisation kan agera både som en nyhetsbyrå och en lokal tidning genom att samarbeta om information som flera har nytta av. 
+Ibland är man mottagare av informationen, och ibland avsändare.
 
-Att detta arbetss?tt har uppst?tt bland nyhetsf?rmedlarna ?r troligen f?r att:
-  * Det ?r f?r dyrt, och inte ens m?jligt, att ha en egen reporter och fotograf p? plats vid samtliga h?ndelser ?ver hela jorden.
-  * Om n?gon vill ?teranv?nda en nyhet man sj?lv bevakat kan man tj?na pengar genom att s?lja informationen utan att det n?dv?ndigtvis konkurrerar med ens egen verksamhet.
-  * Mer aktuell information genom att man som lokal nyhetsf?rmedlare kan prenumerera p? stora internationella nyheter och v?lja ut de som intresserar ens egna l?sare.
+Att detta arbetssätt har uppstått bland nyhetsförmedlarna är troligen för att:
+  * Det är för dyrt, och inte ens möjligt, att ha en egen reporter och fotograf på plats vid samtliga händelser över hela jorden.
+  * Om någon vill återanvända en nyhet man själv bevakat kan man tjäna pengar genom att sälja informationen utan att det nödvändigtvis konkurrerar med ens egen verksamhet.
+  * Mer aktuell information genom att man som lokal nyhetsförmedlare kan prenumerera på stora internationella nyheter och välja ut de som intresserar ens egna läsare.
 
-Syndikering som koncept ?r relevant f?r den offentliga sektorns webbplatser. Organisationerna konkurrerar inte med varandra, man har olika specialiteter, ?r olika stora, har olika mycket resurser och har alla ett behov av att samarbeta f?r att inte flera ska g?ra samma jobb.
+Syndikering som koncept är relevant för den offentliga sektorns webbplatser. Organisationerna konkurrerar inte med varandra, man har olika specialiteter, är olika stora, har olika mycket resurser och har alla ett behov av att samarbeta för att inte flera ska göra samma jobb.
 
-*Syndikering har ett antal f?rdelar:*<br />
+*Syndikering har ett antal fördelar:*<br />
   * *Notifiering*
-  Ist?llet f?r att redakt?ren manuellt bevakar flertalet trov?rdiga informationsk?llor med information m?jligg?rs notifiering om att ny relevant information finns att importera fr?n en p? f?rhand angiven k?lla.
-  Detta m?jligg?r att ?ven om endast ett dokument uppdaterats s? meddelas prenumeranterna om att uppdatering finns.
+  Istället för att redaktören manuellt bevakar flertalet trovärdiga informationskällor med information möjliggörs notifiering om att ny relevant information finns att importera från en på förhand angiven källa.
+  Detta möjliggör att även om endast ett dokument uppdaterats så meddelas prenumeranterna om att uppdatering finns.
   * *Mer automatiserat och mindre jobb*
-  Redakt?rer kan moderera information ist?llet f?r att leta upp information f?r att sedan kopiera och klistra in.
+  Redaktörer kan moderera information istället för att leta upp information för att sedan kopiera och klistra in.
   * *Kvalitativ information och automatiserad uppdatering*
-  Om k?llan till informationen hittar en felaktighet eller av annan anledning uppdaterar materialet kan de som prenumererar p? denna information f? den uppdaterad av sig sj?lvt utan att redakt?rer m?ste medverka.
+  Om källan till informationen hittar en felaktighet eller av annan anledning uppdaterar materialet kan de som prenumererar på denna information få den uppdaterad av sig självt utan att redaktörer måste medverka.
   * *Mer komplett utbud av information*
-  Mindre organisationer kan p? sin egen webbplats erbjuda kvalitetss?krad information fr?n tredje part till sina medborgare utan att beh?va h?nvisa vidare till exempelvis 1177.se, Smittskyddsinstitutet med flera.
-  Detta i sig g?r det m?jligt f?r medborgaren att ta del av informationen direkt fr?n organisationen denne redan har en relation med.
+  Mindre organisationer kan på sin egen webbplats erbjuda kvalitetssäkrad information från tredje part till sina medborgare utan att behöva hänvisa vidare till exempelvis 1177.se, Smittskyddsinstitutet med flera.
+  Detta i sig gör det möjligt för medborgaren att ta del av informationen direkt från organisationen denne redan har en relation med.
 
-Mest nytta av syndikering har man om det g?rs p? ett standardiserat s?tt - d? l?ser man behovet en g?ng och kan anv?nda samma mall f?r informationsutbyte n?r nya informationsk?llor ska bidra i syndikeringen.
+Mest nytta av syndikering har man om det görs på ett standardiserat sätt - då löser man behovet en gång och kan använda samma mall för informationsutbyte när nya informationskällor ska bidra i syndikeringen.
 
 # Att syndikera information mellan webbplatser 
-## Komponenter som beh?vs 
-F?rutom de minst tv? webbplatserna som vill utbyta information s? beh?vs en mellanhand f?r ?verf?randet av information, ?ven ett s?tt f?r b?da webbplatserna att prata med mellanhanden beh?vs.
-Mellanhanden kan i detta fall vara en neutral part i form av systemet Pubsubhubbub, och s?ttet ?r ett till?gg till publiceringssystemet som kan hantera standarden ATOM f?r att s?nda och ta emot information fr?n hubben.
+## Komponenter som behövs 
+Förutom de minst två webbplatserna som vill utbyta information så behövs en mellanhand för överförandet av information, även ett sätt för båda webbplatserna att prata med mellanhanden behövs.
+Mellanhanden kan i detta fall vara en neutral part i form av systemet Pubsubhubbub, och sättet är ett tillägg till publiceringssystemet som kan hantera standarden ATOM för att sända och ta emot information från hubben.
 <br /><br />
-<img src#"http://lh6.ggpht.com/_UyoX091sFhQ/S0Ia7aS2EAI/AAAAAAAAABs/hY_g_nYa_M0/hub.png" alt"En informationsk?lla erbjuder sitt inneh?ll till en hub som sedan kan f?rmedla det vidare till prenumeranter" /> 
+<img src#"http://lh6.ggpht.com/_UyoX091sFhQ/S0Ia7aS2EAI/AAAAAAAAABs/hY_g_nYa_M0/hub.png" alt"En informationskälla erbjuder sitt innehåll till en hub som sedan kan förmedla det vidare till prenumeranter" /> 
 
-<br />Vilket system som agerar mellanhand, eller hub, ?r i sig inte s? viktigt f?rutsatt att det ska vara ett system som st?djer den m?ngfald av funktioner som beh?vs.
-Pubsubhubbub ?r ett s?dant system som ?r t?nkt att vara mellanhanden f?r att sprida RSS och ATOM-fl?den mellan olika parter och fungerar ocks? som notifieringstj?nst genom att meddela prenumeranter n?r ny information finns tillg?nglig.
-F?r att f? exempelvis EpiServer att kunna anv?nda Pubsubhubbub beh?ver ett plugin skapas efter de behov redaktionen har. F?rdelen ?r att detta plugin sedan ?r generellt och g?r att ?teranv?nda f?r andra organisationer som ocks? anv?nder EpiServer.
-Tillkommer fler informationsk?llor kan de kopplas mot samma hub och anv?nds en annan hub kan denna l?ggas till i pluginet.
+<br />Vilket system som agerar mellanhand, eller hub, är i sig inte så viktigt förutsatt att det ska vara ett system som stödjer den mångfald av funktioner som behövs.
+Pubsubhubbub är ett sådant system som är tänkt att vara mellanhanden för att sprida RSS och ATOM-flöden mellan olika parter och fungerar också som notifieringstjänst genom att meddela prenumeranter när ny information finns tillgänglig.
+För att få exempelvis EpiServer att kunna använda Pubsubhubbub behöver ett plugin skapas efter de behov redaktionen har. Fördelen är att detta plugin sedan är generellt och går att återanvända för andra organisationer som också använder EpiServer.
+Tillkommer fler informationskällor kan de kopplas mot samma hub och används en annan hub kan denna läggas till i pluginet.
 
 ## Information och metadata att syndikera 
-Just standarden ATOM ?r bra f?r att beskriva information d? den utan att ut?kas inneh?ller mycket information f?r att beskriva mer ?n bara en artikels titel och inneh?ll. Bland annat finns ?ven kategori, skribent och annan metadata som s? gott som alltid finns och beh?vs i ett publiceringssystem.
+Just standarden ATOM är bra för att beskriva information då den utan att utökas innehåller mycket information för att beskriva mer än bara en artikels titel och innehåll. Bland annat finns även kategori, skribent och annan metadata som så gott som alltid finns och behövs i ett publiceringssystem.
 
-Dock ?r det fortfarande s? att parterna som ska utbyta information m?ste vara ?verens om vilken extrainformation som ska f?lja med syndikeringen. I n?dfall kan det i respektive publiceringssystem mappas upp vilka termer som erbjuds av olika informationsk?llor och vad den lokala motsvarigheten ?r.
+Dock är det fortfarande så att parterna som ska utbyta information måste vara överens om vilken extrainformation som ska följa med syndikeringen. I nödfall kan det i respektive publiceringssystem mappas upp vilka termer som erbjuds av olika informationskällor och vad den lokala motsvarigheten är.
 
-Den information som saknas i ATOM kan man sj?lv ut?ka genom att tagga upp respektive till?gg man vill erbjuda. Exempel p? detta kan vara:
-  * M?lgrupp (allm?nheten, v?rdgivare, etc)
+Den information som saknas i ATOM kan man själv utöka genom att tagga upp respektive tillägg man vill erbjuda. Exempel på detta kan vara:
+  * Målgrupp (allmänheten, vårdgivare, etc)
   * Geografisk information
-  * K?lla
+  * Källa
   * Granskningsreferenser
   * Versionsnummer
   * Datuminformation (revideringsdatum, publiceringsdatum)
   * Informationstyp (kontaktuppgift, kalenderinformation, etc)
-  * Intern relation med annan information (n?sta och f?reg?ende artikels adress)
+  * Intern relation med annan information (nästa och föregående artikels adress)
 
-Samtidigt ?r det bra att anv?nda [Microformats](http://microformats.org ) i de fall s?dana finns tillg?ngliga, exempelvis kalenderinformation och kontaktuppgifter f?r att information d? blir sj?lvbeskrivande.
+Samtidigt är det bra att använda [Microformats](http://microformats.org ) i de fall sådana finns tillgängliga, exempelvis kalenderinformation och kontaktuppgifter för att information då blir självbeskrivande.
 
 # Sammanfattning 
-Hubben, eller hubbarna, ?r l?ttare rent tekniskt att hantera d? det blir mer f?ruts?gbart hur mycket kapacitet de m?ste leverera och prestandan samlas p? ett st?lle. Man samlar denna anstr?ngning hos en specialiserad l?sning ist?llet f?r att ha on?dig ?verkapacitet ute i respektive publiceringssystem och riskera driftst?rningar hos b?de informationsk?llan och dess anv?ndare av importfunktionen.
+Hubben, eller hubbarna, är lättare rent tekniskt att hantera då det blir mer förutsägbart hur mycket kapacitet de måste leverera och prestandan samlas på ett ställe. Man samlar denna ansträngning hos en specialiserad lösning istället för att ha onödig överkapacitet ute i respektive publiceringssystem och riskera driftstörningar hos både informationskällan och dess användare av importfunktionen.
 
-F?rdelarna ?r m?nga j?mf?rt med de mer klassiska l?sningarna. Att en mer h?llbar och l?sare koppling g?rs mellan informationsk?llan och dess prenumeranter, och att det finns en standard att f?lja f?r plugins till nytillkomna publiceringssystem.
+Fördelarna är många jämfört med de mer klassiska lösningarna. Att en mer hållbar och lösare koppling görs mellan informationskällan och dess prenumeranter, och att det finns en standard att följa för plugins till nytillkomna publiceringssystem.
 
-Pubsubhubbub tillsammans med plugin f?r publiceringssystem ?r definitivt en framkomlig v?g f?r att p? ett praktiskt s?tt sk?ta informationsutbyte mellan olika parter.
+Pubsubhubbub tillsammans med plugin för publiceringssystem är definitivt en framkomlig väg för att på ett praktiskt sätt sköta informationsutbyte mellan olika parter.
